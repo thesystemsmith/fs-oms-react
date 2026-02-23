@@ -8,6 +8,7 @@ function Navbar() {
             <span>order management system</span>
             <Link to='/products'>Products</Link>
             <Link to='/orders'>Orders</Link>
+            <Link to='/inventory'>Inventory</Link>
         </nav>
     )
 }
